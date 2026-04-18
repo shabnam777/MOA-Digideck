@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/MOA-Digideck/static/css/main.49c18ed6.css",
+    "main.js": "/MOA-Digideck/static/js/main.51739f03.js",
+    "static/media/vid2.mp4": "/MOA-Digideck/static/media/vid2.41db10acc77f2f9f024c.mp4",
+    "static/media/vid6.mp4": "/MOA-Digideck/static/media/vid6.a969ddef23f5c47a7c87.mp4",
+    "static/media/vid4.mp4": "/MOA-Digideck/static/media/vid4.8cf1b66bd372828582c7.mp4",
+    "static/media/vid1.mp4": "/MOA-Digideck/static/media/vid1.3cb731a755167b616336.mp4",
+    "static/media/vid3.mp4": "/MOA-Digideck/static/media/vid3.34b74abb468a74d21ac3.mp4",
+    "static/media/vid5.mp4": "/MOA-Digideck/static/media/vid5.227c4f831c1d5b7b53af.mp4",
+    "index.html": "/MOA-Digideck/index.html",
+    "main.49c18ed6.css.map": "/MOA-Digideck/static/css/main.49c18ed6.css.map",
+    "main.51739f03.js.map": "/MOA-Digideck/static/js/main.51739f03.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.49c18ed6.css",
+    "static/js/main.51739f03.js"
+  ]
+}
